@@ -9,3 +9,5 @@ Classic Outlook for Windows: File → Options → Mail → Signatures → New. P
 Test a new message and received mail. Older Outlook versions may square rounded corners or change spacing. Mobile clients may need separate setup. Outlook automatic installation is not implemented.
 
 [Official Microsoft instructions](https://support.microsoft.com/en-us/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook).
+
+For a simplified corporate export and an optional inline-image MIME test draft, see [Corporate / Outlook export](corporate-export.md).
